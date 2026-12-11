@@ -6,7 +6,6 @@ Full-stack & AI Engineer at [NashTech](https://nashtechglobal.com) in Hanoi, Vie
 
 - **A ChatGPT app for a UK insurer** (client work at NashTech, so the code is private). Customers get and bind a quote inside a ChatGPT conversation instead of on a website. It runs on a Python MCP server with widget UIs rendered in the chat, and it guides people through four insurance products of nearly 100 conditional questions each. I lead the first implementation of each feature and the proof-of-concept demos with the client.
 - **[Cẩm Nang AI](https://camnangai.com/en)**, my own bilingual AI handbook: 490 articles in Vietnamese and English and 14,000+ visitors in its first 7 months. An agent pipeline I built as Claude Code skills drafts, fact-checks and publishes each article, every one traced back to sources I picked, and eval suites test each prompt change before it ships. Agents ship the features too: 596 merged pull requests, guarded by 157 unit test files, 9 end-to-end specs and Lighthouse CI.
-- **[camnangai-public-sources](https://github.com/tuanhadev/camnangai-public-sources)**: runnable sample projects from the step-by-step guides on Cẩm Nang AI.
 
 ## Recent writing on Cẩm Nang AI
 
