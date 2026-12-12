@@ -10,11 +10,11 @@ Full-stack & AI Engineer at [NashTech](https://nashtechglobal.com) in Hanoi, Vie
 ## Recent writing on Cẩm Nang AI
 
 <!-- writing starts -->
+- [Matt Pocock's Skills: AI Skills for Real Engineers](https://camnangai.com/en/for/developers/matt-pocock-skills) · 2026-12-09
+- [How to Build a Multi-Agent Orchestrator from Scratch](https://camnangai.com/en/engineering/how-to-build-a-multi-agent-orchestrator) · 2026-12-06
 - [How Anthropic Finds Bugs in AI Code](https://camnangai.com/en/for/developers/how-anthropic-finds-bugs-in-ai-code) · 2026-12-01
 - [Critical Thinking When Agents Do the Work](https://camnangai.com/en/for/developers/critical-thinking-when-agents-do-the-work) · 2026-12-01
 - [The 5 Levels of AI Agents: From a Single Prompt to a Production Agent](https://camnangai.com/en/engineering/5-levels-of-ai-agents) · 2026-12-01
-- [Claude Code's Code Mode: How It Replaces Tool Calls with JavaScript](https://camnangai.com/en/tools/claude-code-code-mode) · 2026-11-28
-- [How to Build an Enterprise AI Architecture](https://camnangai.com/en/engineering/how-to-build-enterprise-ai-architecture) · 2026-11-28
 <!-- writing ends -->
 
 More at [camnangai.com/en](https://camnangai.com/en).
