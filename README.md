@@ -10,11 +10,11 @@ Full-stack & AI Engineer at [NashTech](https://nashtechglobal.com) in Hanoi, Vie
 ## Recent writing on Cẩm Nang AI
 
 <!-- writing starts -->
+- [Claude Code Commands Cheatsheet: Complete Reference](https://camnangai.com/en/for/developers/claude-code-commands-cheatsheet) · 2026-12-13
+- [Agent Harness Anti-Patterns: Failure Modes and Hard Boundaries](https://camnangai.com/en/engineering/agent-harness-anti-patterns) · 2026-12-13
 - [How to Turn Claude Code Into a Design God](https://camnangai.com/en/for/professionals/turn-claude-code-into-design-god) · 2026-12-11
 - [Introducing Claude Explore: Shared Artifacts Hub for Teams](https://camnangai.com/en/tools/introducing-claude-explore) · 2026-12-10
 - [Matt Pocock's Skills: AI Skills for Real Engineers](https://camnangai.com/en/for/developers/matt-pocock-skills) · 2026-12-09
-- [Addy Osmani Agent Skills: Engineering Workflows for AI Coding Agents](https://camnangai.com/en/for/developers/addy-osmani-agent-skills) · 2026-12-09
-- [obra/superpowers Skills: Workflow, Execution Modes, and Setup](https://camnangai.com/en/for/developers/complete-guide-obra-superpowers-skills) · 2026-12-09
 <!-- writing ends -->
 
 More at [camnangai.com/en](https://camnangai.com/en).
