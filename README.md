@@ -10,11 +10,11 @@ Full-stack & AI Engineer at [NashTech](https://nashtechglobal.com) in Hanoi, Vie
 ## Recent writing on Cẩm Nang AI
 
 <!-- writing starts -->
+- [Use Claude Duet to Proactively Handle Your Everyday Tasks](https://camnangai.com/en/for/professionals/use-claude-duet-everyday-tasks) · 2026-12-17
+- [BMAD vs. GSD: Which Is Better for Agentic Coding?](https://camnangai.com/en/for/developers/bmad-vs-gsd) · 2026-12-17
+- [What Is Rust? Introduction to the Memory-Safe Systems Language](https://camnangai.com/en/engineering/what-is-rust) · 2026-12-17
 - [Claude Code Commands Cheatsheet: Complete Reference](https://camnangai.com/en/for/developers/claude-code-commands-cheatsheet) · 2026-12-13
 - [Agent Harness Anti-Patterns: Failure Modes and Hard Boundaries](https://camnangai.com/en/engineering/agent-harness-anti-patterns) · 2026-12-13
-- [How to Turn Claude Code Into a Design God](https://camnangai.com/en/for/professionals/turn-claude-code-into-design-god) · 2026-12-11
-- [Introducing Claude Explore: Shared Artifacts Hub for Teams](https://camnangai.com/en/tools/introducing-claude-explore) · 2026-12-10
-- [Matt Pocock's Skills: AI Skills for Real Engineers](https://camnangai.com/en/for/developers/matt-pocock-skills) · 2026-12-09
 <!-- writing ends -->
 
 More at [camnangai.com/en](https://camnangai.com/en).
