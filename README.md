@@ -10,11 +10,11 @@ Full-stack & AI Engineer at [NashTech](https://nashtechglobal.com) in Hanoi, Vie
 ## Recent writing on Cẩm Nang AI
 
 <!-- writing starts -->
+- [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://camnangai.com/en/news/claude-opus-5-6-and-sonnet-5-6-release) · 2026-12-25
+- [Building Always-On Agents: 5-Primitive Architecture for Autonomous AI](https://camnangai.com/en/engineering/building-always-on-agents) · 2026-12-20
 - [Testing for Coding Agents: Designing a Test Suite You Can Delegate To](https://camnangai.com/en/for/developers/testing-for-coding-agents) · 2026-12-19
 - [LLM Security Clearly Explained: Threat Landscape and Defense in Depth](https://camnangai.com/en/engineering/llm-security-clearly-explained) · 2026-12-19
 - [Enterprise RAG: Architecture, Sync, Security, and Operations](https://camnangai.com/en/engineering/enterprise-rag-system-explained) · 2026-12-19
-- [Use Claude Duet to Proactively Handle Your Everyday Tasks](https://camnangai.com/en/for/professionals/use-claude-duet-everyday-tasks) · 2026-12-17
-- [BMAD vs. GSD: Which Is Better for Agentic Coding?](https://camnangai.com/en/for/developers/bmad-vs-gsd) · 2026-12-17
 <!-- writing ends -->
 
 More at [camnangai.com/en](https://camnangai.com/en).
