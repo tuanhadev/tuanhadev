@@ -10,11 +10,11 @@ Full-stack & AI Engineer at [NashTech](https://nashtechglobal.com) in Hanoi, Vie
 ## Recent writing on Cẩm Nang AI
 
 <!-- writing starts -->
+- [How to Evaluate an Agent Skill: Routing, Quality, and Efficiency](https://camnangai.com/en/for/developers/how-to-evaluate-an-agent-skill) · 2026-12-31
+- [What Is Domain-Driven Design (DDD)? Architecture and When to Use It](https://camnangai.com/en/for/developers/domain-driven-design-demystified) · 2026-12-31
+- [What Actually Runs When You Start an AI Agent?](https://camnangai.com/en/engineering/what-actually-runs-when-you-start-an-ai-agent) · 2026-12-31
 - [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://camnangai.com/en/news/claude-opus-5-6-and-sonnet-5-6-release) · 2026-12-25
 - [Building Always-On Agents: 5-Primitive Architecture for Autonomous AI](https://camnangai.com/en/engineering/building-always-on-agents) · 2026-12-20
-- [Testing for Coding Agents: Designing a Test Suite You Can Delegate To](https://camnangai.com/en/for/developers/testing-for-coding-agents) · 2026-12-19
-- [LLM Security Clearly Explained: Threat Landscape and Defense in Depth](https://camnangai.com/en/engineering/llm-security-clearly-explained) · 2026-12-19
-- [Enterprise RAG: Architecture, Sync, Security, and Operations](https://camnangai.com/en/engineering/enterprise-rag-system-explained) · 2026-12-19
 <!-- writing ends -->
 
 More at [camnangai.com/en](https://camnangai.com/en).
